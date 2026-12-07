@@ -5627,6 +5627,7 @@
   "Código de 6 dígitos": "6-digit code",
   "Dígito": "Digit",
   "Email inválido. Confira o campo.": "Invalid email. Check the field.",
+  "Não foi possível confirmar o envio. Verifique a caixa de entrada e o spam antes de solicitar outro e-mail.": "We couldn't confirm delivery. Check your inbox and spam folder before requesting another email.",
   "Não foi possível enviar o e-mail. Tente novamente.": "Couldn't send the email. Please try again.",
   "Verifique seu e-mail": "Check your email",
   "Se existir uma conta com esse e-mail, enviamos um link para redefinir a senha.": "If there's an account with that email, we've sent a link to reset the password.",
